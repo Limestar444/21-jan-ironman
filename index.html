@@ -10,21 +10,34 @@
   <meta property="og:type" content="website">
 
   <style>
-    /* Colours: dark marble look to match the poster. Change them here if you want a different feel. */
+    /* Brand fonts: Montserrat, stored in the fonts folder so the site doesn't call other websites. */
+    @font-face {
+      font-family: "Montserrat";
+      font-weight: 500;
+      src: url("fonts/montserrat-latin-500-normal.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Montserrat";
+      font-weight: 800;
+      src: url("fonts/montserrat-latin-800-normal.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    /* Brand look: black marble with white text. The full style guide is in BRAND.md. */
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 500;
       color: #f2f2f2;
       line-height: 1.6;
       background-color: #1a1a1a;
-      background-image:
-        radial-gradient(ellipse at 15% 10%, #2e2e2e 0%, transparent 45%),
-        radial-gradient(ellipse at 85% 35%, #262626 0%, transparent 40%),
-        radial-gradient(ellipse at 30% 75%, #2b2b2b 0%, transparent 45%),
-        radial-gradient(ellipse at 90% 95%, #242424 0%, transparent 40%);
-      background-attachment: fixed;
+      background-image: url("assets/marble.jpg");
+      background-size: 1000px 1000px;
+      background-repeat: repeat;
     }
 
     a { color: #ffffff; }
